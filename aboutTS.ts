@@ -112,3 +112,16 @@ let numbers: number[] = [10, 20, 30];
 let names: string[] = ['John', 'Ali', 'David'];
 
 let isActive: boolean[] = [true, false, true];
+
+
+// FUNCTION:
+
+function add(a: number, b: number): number {
+    return a + b;
+}
+
+// parametrdan keyin "number" yozsa ham yozmasa ham bo'ladi. bu return number bo'ladi degani. 
+function calculate(a: number, b: number) {
+    return a + b;
+}
+
