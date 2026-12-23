@@ -1,19 +1,20 @@
-console.log("BRR: STARTED")
+import dotenv from 'dotenv';     // .env fileni o'qish uchun package
 
-import moment from "moment";
-const currentTime = moment().format("YYYY MM DD");
-console.log(currentTime);
+dotenv.config();
+/* dotenv ning config methodi bor.
+1. .env faylini topadi.
+2. Fayl ichidagi ma'lumotlarni o'qiydi.
+3. Ularni process.env object'iga joylashtiradi.
+*/
 
-const person: string = "Adam";
-const age: number = 25;
+console.log("PORT:", process.env.PORT);
 
-console.log(`My name is ${person} and I'm ${age}`);
+/*
+process — Node.js tomonidan taqdim etiladigan GLOBAL object.
+U hozir ishlayotgan Node.js process haqida ma'lumot va boshqaruv imkoniyatlarini beradi.
+env — uning property'si.
 
+process.env — environment variable'lar saqlanadigan object. 
+ */
 
-// ARCHITECTURAL PATTERN: MVC, DI, MVP
-// MVC > Module View Controller
-// DI > Dependency injection
-// MVP > Module View Presenter
-
-// DESIGN PATTERN: Middleware, Decotar
-// Middleware > 
+console.log("Mongo:", process.env.MONGO_URL)
