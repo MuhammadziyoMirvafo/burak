@@ -2,7 +2,7 @@ import dotenv from 'dotenv';     // .env fileni o'qish uchun package
 
 dotenv.config();
 /* dotenv ning config methodi bor.
-1. .env faylini topadi.
+1. .env faylini topadi.  (biz ham fileni shunday nomlaganimiz yaxshi)
 2. Fayl ichidagi ma'lumotlarni o'qiydi.
 3. Ularni process.env object'iga joylashtiradi.
 */
@@ -18,3 +18,12 @@ process.env — environment variable'lar saqlanadigan object.
  */
 
 console.log("Mongo:", process.env.MONGO_URL)
+
+import mongoose from 'mongoose';
+
+mongoose.connect(process.env.MONGO_URL as string, {})
+    .then((data) => {
+        console.log("MongoDB connected successfully");
+        const PORT = process.env.PORT ?? 3003;
+    })
+    .catch((err) => console.log("ERROR on connection MongoDB", err));
