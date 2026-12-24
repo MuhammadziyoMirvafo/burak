@@ -7,7 +7,7 @@ dotenv.config();
 3. Ularni process.env object'iga joylashtiradi.
 */
 
-console.log("PORT:", process.env.PORT);
+// console.log("PORT:", process.env.PORT);
 
 /*
 process — Node.js tomonidan taqdim etiladigan GLOBAL object.
