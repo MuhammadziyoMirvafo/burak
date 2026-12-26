@@ -1,6 +1,8 @@
 import { T } from "../libs/types/common";
 import { type Request, type Response } from 'express';
 
+// REACT 
+
 const memberController: T = {};
 memberController.goHome = (req: Request, res: Response) => {
     try {
