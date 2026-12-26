@@ -1,5 +1,6 @@
 import { T } from "../libs/types/common";
 import { type Request, type Response } from 'express';
+import MemberService from "../models/Member.service";  // membercontroller va servicecontroller uchun xizmat qiladi 
 
 const restaurantController: T = {};
 restaurantController.goHome = (req: Request, res: Response) => {
