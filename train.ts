@@ -1,3 +1,46 @@
+/*TASK N
+Stringni palindrom ekanligini aniqlab true yoki false qaytarsin.
+Masalan: palindromCheck("dad") return true
+
+SOLUTION:
+ */
+
+function palindromCheck(word: string): boolean {
+    const reversed = word.split("").reverse().join("");
+    // console.log(reversed);
+
+    return word === reversed;
+};
+
+const result1 = palindromCheck("bob");
+console.log("result1:", result1);
+
+const result2 = palindromCheck("bobom");
+console.log("result2:", result2);
+
+
+// OPTION - 2
+// for...of — useful for custom logic
+
+// function reverseString(word: string) {
+//     let reversed = "";
+
+//     for (const char of word) {
+//         reversed = char + reversed;
+//     }
+
+//     return reversed;
+// }
+
+// const result3 = palindromCheck("dady");
+// console.log("result4:", result3);
+
+// const result4 = palindromCheck("mom");
+// console.log("result4:", result4);
+
+
+/////////////////////////////////////////////////////////////////////////////////////
+
 /* TASK M
 
 Array ichidagi har bir raqam uchun raqamning o'zi va
@@ -5,7 +48,7 @@ uning kvadratidan tashkil topgan object hosil qilib qaytarsin.
 
 Masalan: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, ...]
 
-SOLUTION: 
+SOLUTION:
 */
 
 // - Ichki return → bitta object qaytaradi.
@@ -42,26 +85,29 @@ SOLUTION:
 // console.log("result:", result)
 
 
-// OPTION -3
-function getSquareNumbers(numbers: number[]) {
-    const result = [];
-    // bo‘sh array yaratyapsiz. keyinchalik hisoblangan objectlarni shu array ichiga yig‘amiz.
+// // OPTION -3
+// function getSquareNumbers(numbers: number[]) {
+//     const result = [];
+//     // bo‘sh array yaratyapsiz. keyinchalik hisoblangan objectlarni shu array ichiga yig‘amiz.
 
-    for (const numb of numbers) {
-        result.push({
-            Number: numb,
-            Square: numb * numb
-        });
-        // result.push({...}) ikkita ish bajaradi > Birinchisi — object yaratadi.
-        //                            > Ikkinchisi — push() orqali yaratilgan objectni result arrayiga qo‘shadi.
-    }
+//     for (const numb of numbers) {
+//         result.push({
+//             Number: numb,
+//             Square: numb * numb
+//         });
+//         // result.push({...}) ikkita ish bajaradi > Birinchisi — object yaratadi.
+//         //                            > Ikkinchisi — push() orqali yaratilgan objectni result arrayiga qo‘shadi.
+//     }
 
-    return result;    // Bu yerda function tayyor bo‘lgan arrayni qaytaradi.
-}
+//     return result;    // Bu yerda function tayyor bo‘lgan arrayni qaytaradi.
+// }
 
 
-const result = getSquareNumbers([4, 5, 8])
-console.log("result:", result)
+// const result = getSquareNumbers([4, 5, 8])
+// console.log("result:", result)
+
+//////////////////////////////////////////////////////////////////
+
 
 /*TASK L
 
